@@ -1,23 +1,36 @@
 project:
-  type: book
+  type: website
   output-dir: docs
+  title: "Professor Robson"
 
 lang: pt
 
-#listing: 
-  #categories: true
+website:
+  navbar: # MENU TOPO
+    # theme: sketchy
+    background: primary
+    search: true
+    right:
+      - text: "Prefácio"
+        href: index.qmd
+      - gramatica/gramatica.qmd
+      - literatura/literatura.qmd
+      - redacao/redacao.qmd
 
-book:
-  # title: "Professor Robson"
-  author: "Prof. Robson"
-  #date: "4/24/2023"
-  page-navigation: true
-  chapters:
-    - index.qmd
-    - escolas/escolas.qmd
-    #- summary.qmd
-    - part: literatura/literatura.qmd ### LITERATURA
-      chapters:
+  sidebar: # MENU LATERAL
+    style: "docked"
+    collapse-level: 1
+    collapse: true
+    contents:
+      - text: "Início"
+        href: index.qmd
+      - section: "Gramática" # GRAMÁTICA
+        # href: gramatica/gramatica.qmd ### GRAMÁTICA
+        contents:
+            - gramatica/gramatica.qmd
+      - section: "Literatura"
+        # href: literatura/literatura.qmd
+        contents:
           - literatura/trovadorismo.qmd
           - literatura/romantismo-prosa.qmd
           - literatura/livro-iracema.qmd
@@ -28,57 +41,45 @@ book:
           - literatura/lima-barreto.qmd
           - literatura/monteiro-lobato.qmd
           - literatura/augusto-anjos.qmd
-    - part: redacao/redacao.qmd ### REDAÇÃO
-      chapters:
+      - section: "Redação" # REDAÇÃO
+        contents:
           - redacao/cronica-scliar.qmd
           - redacao/carta-argumentativa-proposta-01.qmd
-    - part: gramatica/gramatica.qmd ### GRAMÁTICA
-      chapters:
-          - gramatica/gramatica.qmd
-    - part: escolas/escolas.qmd ### GRAMÁTICA
-      chapters:
-          - escolas/2eefe_conteudo.qmd
-          - escolas/1eemp_conteudo.qmd
-          - escolas/2eemp_conteudo.qmd
-          - escolas/3eemp_conteudo.qmd
-    #- references.qmd
-  #appendices:
-    #- cap_01.qmd
-    #- cap_01.qmd
+      - section: "Escolas"
+        # href: escolas/escolas.qmd ### GRAMÁTICA
+        contents:
+            - escolas/2eefe_conteudo.qmd
+            - escolas/1eemp_conteudo.qmd
+            - escolas/2eemp_conteudo.qmd
+            - escolas/3eemp_conteudo.qmd
   page-footer:
     center: 
       - text: "Prefácio"
         href: index.qmd
 
+format:
+  html:
+    theme: # flatly # journal sketchy
+      # - cosmo
+      # - style.scss
+      dark: darkly # [cosmo, theme-dark.scss]
+      light: flatly # [cosmo, theme.scss]
+
+    # dark: darkly
+    # css: styles.css
+    # toc: true
+
+navbar:
+  colapse: true
+  background: primary
+  toc-expand: false
 #sidebar: 
   #collapse: true
 
 number-sections: false
     
-    
 bibliography: references.bib # exportar como "Better BibLaTeX"
-#csl: abnt-ufmg.csl # NÃO USAR!!!
 
-format:
-  html:
-    theme:
-      dark: solar #slate #darkly #superhero #flatly #sketchy #lux #litera #darkly #superhero
-      light: flatly #litera
-    code-copy: true
-    linestretch: 1.5 # Espaçamento de linha (padrão = 1.5)
-    margin-left: 00mm
-    margin-right: 00mm
-    margin-top: 00mm
-    margin-bottom: 00mm
-  pdf:
-    documentclass: scrreprt
-    include-in-header: 
-      text: |
-        \usepackage{makeidx}
-        \makeindex
-    include-after-body: 
-      text: |
-        \printindex
 highlight-style: pygments
 
 editor: source

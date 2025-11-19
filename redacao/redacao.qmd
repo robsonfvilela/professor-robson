@@ -1,5 +1,5 @@
 ---
-title: "REDAÇÃO"
+title: "Redação"
 categories: [Literatura]
 ---
 

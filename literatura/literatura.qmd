@@ -1,9 +1,7 @@
 ---
+title: "Literatura"
 categories: [Literatura]
 ---
-
-# LITERATURA
-
 
 ```{r}
 1 + 1

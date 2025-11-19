@@ -1,9 +1,7 @@
 ---
+title: "Gramática"
 categories: [Literatura]
 ---
-
-# GRAMÁTICA
-
 
 ```{r}
 1 + 1

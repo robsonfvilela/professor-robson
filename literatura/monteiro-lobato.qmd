@@ -20,7 +20,7 @@ Homem atuante, Monteiro Lobato afirmava que “um país se faz com homens e livr
 
 
 :::{.column-margin}
-![Monteiro Lobato](img/monteiro-lobato.jpg)
+![Monteiro Lobato](../img/monteiro-lobato.jpg)
 
 José Bento **Monteiro Lobato** nasceu em Taubaté, interior paulista, em 1882. Formado em Direito, trabalhou como procurador público e colaborou com a imprensa. Em 1911, herdou a fazenda Buquira de seu avô, o visconde de Tremembé. Em 1918, comprou a *Revista do Brasil* e fundou a Editora Monteiro Lobato. Em 1925, fundou a Companhia Editora Nacional, que foi a pioneira das grandes editoras brasileiras, e, posteriormente, participou da fundação da Editora Brasiliense. Em 1948, morreu em decorrência de um acidente vascular cerebral (AVC).
 
